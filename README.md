@@ -1,60 +1,29 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sheet-main?username=hackitwithseo&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F266646940%3Fu%3Dcf549a8270ba01ce2999a944fa64619db149db38%26v%3D4&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/sheet-main?username=hackitwithseo&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F266646940%3Fu%3Dcf549a8270ba01ce2999a944fa64619db149db38%26v%3D4&mode=dark" width="100%" alt="hackitwithseo's character sheet" />
-</picture>
+<h3 align="center">hackitwithseo</h3>
+<p align="center">I build small tools, browser games and Android apps — mostly things I wanted for myself.</p>
 
+<p align="center"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black"> <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white"> <img alt="HTML" src="https://img.shields.io/badge/HTML-e34c26?style=flat-square&logo=html5&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cpp&logoColor=white"></p>
 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hackitwithseo&theme=github_dark&show=icons&hide_border=true"><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=hackitwithseo&theme=default&show=icons&hide_border=true" height="150"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=hackitwithseo&layout=compact&theme=github_dark&hide_border=true"><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api/top-langs?username=hackitwithseo&layout=compact&theme=default&hide_border=true" height="150"></picture>
+</p>
 
+<h2 align="center">Featured</h2>
+<p align="center">A few of the ones I spent the most time on.</p>
 
-<div align="center">
-
-<table align="center" width="95%">
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/hackitwithseo/YT-Sponsor-Skipper">
-<img src="https://img.shields.io/badge/01-YT_Sponsor_Skipper-1b222c?style=for-the-badge&logo=github&logoColor=39b451&labelColor=141a22" width="300">
-</a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/hackitwithseo/Twich-Addblock-Analyzer">
-<img src="https://img.shields.io/badge/02--Twich_Addblock+Anlz-1b222c?style=for-the-badge&logo=github&logoColor=39b451&labelColor=141a22" width="300">
-</a>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/hackitwithseo/-MYAPP-">
-<img src="https://img.shields.io/badge/03--MYAPP-1b222c?style=for-the-badge&logo=github&logoColor=39b451&labelColor=141a22" width="300">
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/hackitwithseo/Insta-Loock">
-<img src="https://img.shields.io/badge/04--Insta_Loock-1b222c?style=for-the-badge&logo=github&logoColor=39b451&labelColor=141a22" width="300">
-</a>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/hackitwithseo/INF-EXE">
-<img src="https://img.shields.io/badge/05--INF_EXE-1b222c?style=for-the-badge&logo=github&logoColor=39b451&labelColor=141a22" width="300">
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/hackitwithseo/JarvisLauncher">
-<img src="https://img.shields.io/badge/06--JarvisLauncher-1b222c?style=for-the-badge&logo=github&logoColor=39b451&labelColor=141a22" width="300">
-</a>
-</td>
-</tr>
+<p align="center">
+<table align="center">
+<tr><td width="50%" valign="top"><h4 align="center"><a href="https://github.com/hackitwithseo/kviz-web">kviz-web</a></h4><p align="center"><img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="" height="22"></p><p align="center"><sub>Dějepisný kvíz – kultura 17. a 18. století (Next.js, Supabase, Vercel)</sub></p><sub>updated 7 Dec 2026</sub></td><td width="50%" valign="top"><h4 align="center"><a href="https://github.com/hackitwithseo/shelf">shelf</a></h4><p align="center"><img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="" height="22"></p><p align="center"><sub>Shelf — bookmarked puzzle sites</sub></p><sub>updated 5 Dec 2026</sub></td></tr><tr><td width="50%" valign="top"><h4 align="center"><a href="https://github.com/hackitwithseo/tembed-remote">tembed-remote</a></h4><p align="center"><img src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" alt="" height="22"></p><p align="center"><sub>Android app for controlling the LilyGO T-Embed CC1101 WiFi repeater over its hotspot.</sub></p><sub>updated 4 Dec 2026</sub></td><td width="50%" valign="top"><h4 align="center"><a href="https://github.com/hackitwithseo/one-armed-robber-web">one-armed-robber-web</a></h4><p align="center"><img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="" height="22"></p><p align="center"><sub>Browser heist game — one arm, one duffel, one way out. Three.js + Vite.</sub></p><sub>updated 26 Nov 2026</sub></td></tr><tr><td width="50%" valign="top"><h4 align="center"><a href="https://github.com/hackitwithseo/europe-capitals-trainer">europe-capitals-trainer</a></h4><p align="center"><img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="" height="22"></p><p align="center"><sub>Europe capitals trainer: quiz + interactive map (deployed on Vercel)</sub></p><sub>updated 23 Nov 2026</sub></td><td width="50%" valign="top"><h4 align="center"><a href="https://github.com/hackitwithseo/YT-Sponsor-Skipper">YT-Sponsor-Skipper</a></h4><p align="center"><img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="" height="22"></p><p align="center"><sub>Simple Sponsor Skipping YT Tool</sub></p><sub>updated 8 Nov 2026</sub></td></tr>
 </table>
+</p>
 
-</div>
+<h2>All repositories</h2>
+<p align="center">Public repositories, newest first.</p>
 
+<p align="center">
+<table align="center"><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/Dashboard">Dashboard</a></b> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="" height="18"><br><sub>Just a Dashboard</sub><br><sub>updated 16 Nov 2026</sub></td><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/car-thingy">car-thingy</a></b> <img src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" alt="" height="18"><br><sub>updated 13 Nov 2026</sub></td></tr><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/Twich-Addblock-Analyzer">Twich-Addblock-Analyzer</a></b> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="" height="18"><br><sub>Twich Addblock + Analyze the Chat</sub><br><sub>updated 9 Nov 2026</sub></td><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/hackitwithseo">hackitwithseo</a></b><br><sub>Profile README</sub><br><sub>updated 9 Nov 2026</sub></td></tr><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/kahoot-plus">kahoot-plus</a></b> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white" alt="" height="18"><br><sub>updated 1 Nov 2026</sub></td><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/Screenshare">Screenshare</a></b> <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="" height="18"><br><sub>updated 19 Oct 2026</sub></td></tr><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/surfd.net-local">surfd.net-local</a></b><br><sub>updated 17 Oct 2026</sub></td><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/Schwend">Schwend</a></b> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="" height="18"><br><sub>creates new button in instagram witch will automaticly send the reel to chosen username.</sub><br><sub>updated 15 Oct 2026</sub></td></tr><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/Ambient-Ligth-For-YT">Ambient-Ligth-For-YT</a></b><br><sub>updated 1 Oct 2026</sub></td><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/MMMMAP">MMMMAP</a></b> <img src="https://img.shields.io/badge/HTML-e34c26?style=flat-square&logo=html5&logoColor=white" alt="" height="18"><br><sub>updated 3 Jul 2026</sub></td></tr><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/INF-EXE">INF-EXE</a></b><br><sub>updated 17 May 2026</sub></td><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/-MYAPP-">-MYAPP-</a></b><br><sub>If u want it that bad look at the code</sub><br><sub>updated 11 May 2026</sub></td></tr><tr><td width="50%" valign="top"><b><a href="https://github.com/hackitwithseo/JarvisLauncher">JarvisLauncher</a></b> <img src="https://img.shields.io/badge/Batchfile-4d4d4d?style=flat-square" alt="" height="18"><br><sub>All credits go to this legend : FatihMakes</sub><br><sub>updated 10 May 2026</sub></td></tr></table>
+</p>
 
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sheet-inventory?username=hackitwithseo&mode=light" />
-  <img src="https://www.gitskins.com/api/section/sheet-inventory?username=hackitwithseo&mode=dark" width="100%" alt="Inventory: the languages I write" />
-</picture>
-
+<p align="center">
+<a href="https://github.com/hackitwithseo?tab=repos"><b>View all repositories on GitHub →</b></a>
+</p>
