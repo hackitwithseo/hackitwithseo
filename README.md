@@ -4,8 +4,9 @@
 <p align="center"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black"> <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white"> <img alt="HTML" src="https://img.shields.io/badge/HTML-e34c26?style=flat-square&logo=html5&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cpp&logoColor=white"></p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hackitwithseo&theme=github_dark&show=icons&hide_border=true"><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=hackitwithseo&theme=default&show=icons&hide_border=true" height="150"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=hackitwithseo&layout=compact&theme=github_dark&hide_border=true"><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api/top-langs?username=hackitwithseo&layout=compact&theme=default&hide_border=true" height="150"></picture>
+<p align="center">
+<img alt="24 public repos" src="https://img.shields.io/badge/24_public_repos-2b2b2b?style=flat-square">
+<img alt="2 followers" src="https://img.shields.io/badge/2_followers-2b2b2b?style=flat-square">
 </p>
 
 <h2 align="center">Featured</h2>
